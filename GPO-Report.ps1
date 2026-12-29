@@ -13,8 +13,12 @@ GPO HTML is embedded in the single output file.
 No external dependencies are required for viewing the HTML report.
 
 Site links and full low-level ACLs may need additional investigation.
+
+Created by YH with the help of AI
 #>
 
+
+# You need to change your domain 
 [CmdletBinding()]
 param(
     [string]$Domain = 'ylab.local',
